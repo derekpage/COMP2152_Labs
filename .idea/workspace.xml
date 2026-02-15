@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="d2a45b25-8077-4c80-841d-20fbc60697a7" name="Changes" comment="Completed Lab 3">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Week04/lab04.py" beforeDir="false" afterPath="$PROJECT_DIR$/Week04/lab04.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -72,7 +72,7 @@
       <workItem from="1769377251071" duration="239000" />
       <workItem from="1769377500901" duration="1688000" />
       <workItem from="1769450013178" duration="22000" />
-      <workItem from="1771193760278" duration="5012000" />
+      <workItem from="1771193760278" duration="5196000" />
     </task>
     <task id="LOCAL-00001" summary="Completed Lab 1">
       <option name="closed" value="true" />

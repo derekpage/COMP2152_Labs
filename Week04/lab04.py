@@ -35,7 +35,7 @@ print()
 # ============================================
 # Part A: Brute Force with Nested Loops
 def two_sum_brute_force(numbers, target):
-    # TODO: Use nested loops to find the pair
+    # Use nested loops to find the pair
     # Outer loop: i from 0 to len(numbers)
     for i in range(len(numbers)):
         # Inner loop: j from i+1 to len(numbers)
